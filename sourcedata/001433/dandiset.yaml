@@ -1,0 +1,46 @@
+'@context': https://raw.githubusercontent.com/dandi/schema/master/releases/0.6.9/context.json
+about: []
+access:
+- schemaKey: AccessRequirements
+  status: dandi:OpenAccess
+assetsSummary:
+  numberOfBytes: 0
+  numberOfFiles: 0
+  schemaKey: AssetsSummary
+citation: Breathing rhythm and place dataset (2025). (Version draft) [Data set]. DANDI
+  Archive. https://dandiarchive.org/dandiset/001433/draft
+contributor:
+- awardNumber: 1 R01 NS 123903-03
+  name: National Institutes of Health (NIH)
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- email: smear@uoregon.edu
+  identifier: 0000-0003-4689-388X
+  name: Smear, Matt
+  roleName:
+  - dcite:ContactPerson
+  - dcite:Author
+  - dcite:Conceptualization
+  - dcite:DataCurator
+  - dcite:DataManager
+  schemaKey: Person
+dateCreated: '2025-05-05T18:39:37.730571+00:00'
+description: These are behavioral and electrophysiological data from recordings of
+  sniffing, video, and OB electrophysiology in freely-behaving mice given no stimulus,
+  reward, or task. 1 1 R01 NS 123903
+ethicsApproval: []
+id: DANDI:001433/draft
+identifier: DANDI:001433
+license:
+- spdx:CC-BY-4.0
+manifestLocation:
+- https://api.dandiarchive.org/api/dandisets/001433/versions/draft/assets/
+name: Breathing rhythm and place dataset
+relatedResource: []
+repository: https://dandiarchive.org
+schemaKey: Dandiset
+schemaVersion: 0.6.9
+url: https://dandiarchive.org/dandiset/001433/draft
+version: draft
+wasGeneratedBy: []
